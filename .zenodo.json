@@ -1,0 +1,27 @@
+{
+  "title": "Deterministic Polynomial-Time O(√(log n))-Competitive Online Metric Matching on the Real Line",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-31",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "We give a deterministic polynomial-time algorithm for irrevocable online metric matching on the real line that is O(√(log₂(2n)))-competitive on every prefix with zero additive term, uses O(n⁵ log³⁄²(2n)) exact arithmetic operations and comparisons per arrival in the worst case, and matches the unconditional Ω(√(log n)) lower bound for randomized algorithms. The n known server locations may repeat, and requests may depend on earlier assignments. The benchmark for each prefix is its minimum-cost injection into the original server set. The main difficulty is to round a changing estimate of unused supply without repeatedly crossing the same half-integer at negligible cost. We fit a family of convex losses to cumulative supply and demand. A single potential controls both the total movement of the fits' clipped representatives and their movement relative to the local spread of the family. At each cut we partition time once. When a later assignment covers several windows, the fitted unused counts at the near ties it observes lie in a common interval of length two. This lets nearby gaps share a rounding threshold. Exact isotonic optimization and a reduction to bounded grids give polynomial bit complexity for rational inputs.",
+  "keywords": [
+    "online metric matching",
+    "competitive analysis",
+    "deterministic algorithms",
+    "isotonic regression"
+  ],
+  "language": "eng"
+}
